@@ -1,0 +1,22 @@
+# Global ignores
+.DS_Store
+Thumbs.db
+
+# Node
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.angular/cache/
+**/coverage/
+
+# Java/Maven
+**/target/
+**/*.class
+
+# IDE
+**/.idea/
+**/.vscode/*
+**/*.iml
+**/.classpath
+**/.project
+**/.settings/
